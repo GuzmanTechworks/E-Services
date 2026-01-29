@@ -1,0 +1,29 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Users</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-item>
+    <ion-input placeholder="Name" [(ngModel)]="name"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-input placeholder="Email" [(ngModel)]="email"></ion-input>
+  </ion-item>
+
+  <ion-button expand="full" (click)="addUser()">Add</ion-button>
+
+  <ion-list>
+    <ion-item *ngFor="let u of users">
+      <ion-label>
+        <h2>{{ u.name }}</h2>
+        <p>{{ u.email }}</p>
+      </ion-label>
+      <ion-button color="danger" (click)="deleteUser(u.id)">
+        Delete
+      </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content>

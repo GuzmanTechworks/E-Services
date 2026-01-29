@@ -1,0 +1,7 @@
+{
+  "name": "PGC E-Services",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

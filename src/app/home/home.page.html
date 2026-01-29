@@ -1,0 +1,78 @@
+<!-- <ion-header translucent>
+  <ion-toolbar>
+    <ion-title>
+      <img src="assets/logo/egovph.png" class="logo" />
+    </ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button fill="clear">
+        <ion-icon name="notifications-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header> -->
+
+<ion-content>
+
+  <!-- USER HEADER -->
+  <div class="user-header">
+    <ion-avatar>
+      <img src="assets/picture/me.jpg" />
+    </ion-avatar>
+
+    <div class="user-info">
+      <h3>Hi, <strong>ALDWIN CHESTER GUZMAN</strong></h3>
+      <p>Information Systems Division</p>
+    </div>
+
+    <img src="assets/logo/cagayan.png" class="sun-logo" />
+  </div>
+
+  
+
+  <!-- FEATURED CARD -->
+  <!-- <div class="featured-card">
+    <img src="assets/banner/etravel.png" />
+  </div> -->
+
+  <!-- FEATURED SERVICES -->
+  <h4 class="section-title">Featured PGC E-Services</h4>
+
+  <div class="featured-services" >
+    <div class="feature ion-activatable ripple-parent"
+        (click)="openInternal('https://portal.cagayan.gov.ph/home')"
+
+    >
+     <ion-ripple-effect></ion-ripple-effect>
+      <h5>PORTAL (REQUEST TO ISD)</h5>
+      <p>Request for ICT Repair/Technical Support by Information Systems Division</p>
+    
+    
+    </div>
+
+    <!-- <div class="feature">
+      <h5>Local Government Services</h5>
+      <p>Local Documents</p>
+    </div> -->
+  </div>
+
+  <!-- HERO BANNER -->
+  <!-- <div class="hero-banner">
+    <img src="assets/banner/bagong-pilipinas.png" />
+  </div> -->
+  <h4 class="section-title">Provincial Government of Cagayan Websites</h4>
+
+  <!-- SERVICES GRID -->
+  <div class="services-grid">
+    <div class="service-item ion-activatable ripple-parent" *ngFor="let s of services" 
+    (click)="openLink(s.url)"
+>
+      <ion-icon [name]="s.icon"></ion-icon>
+      <span>{{ s.label }}</span>
+      <ion-badge *ngIf="s.new" color="danger">New</ion-badge>
+      <ion-ripple-effect></ion-ripple-effect>
+
+    </div>
+  </div>
+</ion-content>
+

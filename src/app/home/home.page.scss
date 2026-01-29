@@ -1,0 +1,121 @@
+ion-toolbar {
+  --background: #ffffff;
+}
+
+.logo {
+  height: 28px;
+}
+
+.user-header {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  gap: 12px;
+}
+
+.user-info {
+  flex: 1;
+
+  h3 {
+    margin: 0;
+    font-size: 16px;
+  }
+
+  p {
+    margin: 0;
+    font-size: 13px;
+    color: #777;
+  }
+}
+ion-avatar{
+  height: 50px;
+  width: 50px;
+}
+.sun-logo {
+  height: 50px;
+}
+
+.hero-banner {
+  padding: 0 16px;
+
+  img {
+    width: 100%;
+    border-radius: 14px;
+  }
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  padding: 16px;
+}
+
+.service-item {
+  background: #f5f7fb;
+  border-radius: 14px;
+  padding: 14px 8px;
+  text-align: center;
+  position: relative;
+
+  ion-icon {
+    font-size: 26px;
+    color: #1e5eff;
+  }
+
+  span {
+    display: block;
+    font-size: 12px;
+    margin-top: 6px;
+  }
+
+  ion-badge {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    font-size: 9px;
+  }
+}
+
+.featured-card {
+  padding: 0 16px 16px;
+
+  img {
+    width: 100%;
+    border-radius: 14px;
+  }
+}
+
+.section-title {
+  padding: 0 16px;
+  font-weight: 600;
+}
+
+.featured-services {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  padding: 16px;
+}
+
+.feature {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+
+  h5 {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  p {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #666;
+  }
+}
+
+ion-tab-bar {
+  --background: #ffffff;
+}
